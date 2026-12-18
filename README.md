@@ -9,7 +9,7 @@ The skill ships as `study-cycle/` with the internal name `study-lms`.
 ## Quick start
 
 ```
-git clone https://github.com/<your-username>/<your-repo>.git
+git clone https://github.com/leunair/learning-system.git
 ```
 
 1. Zip the `study-cycle/` folder, or download `study-cycle.zip` from the [latest release](../../releases/latest).
